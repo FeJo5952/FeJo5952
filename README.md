@@ -1,6 +1,7 @@
 # Hi, I'm Felix John
 
 **Data Analyst | Exploring Machine Learning & AI**
+
 I'm a Data Analyst with a growing interest in machine learning, artificial intelligence, and building things that solve real-world problems.
 
 I enjoy exploring how data, mathematics, and software come together to create intelligent systems. My interests extend beyond traditional data analytics into AI engineering, computer vision, geospatial applications, and LLM-powered systems.
